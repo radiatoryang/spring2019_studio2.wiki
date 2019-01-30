@@ -1,3 +1,15 @@
+creative challenge results:
+<pre>(13) A competitive game from a genre that’s usually associated with complexity or high barrier-to-entry, but simplified as much as possible
+(9) A multiplayer game where players cheat
+(15) Can we incorporate strong cooperation elements into a stealth game?
+(9) Can players play in a 4-dimensional space?
+(12) Can there be a narrative game with either no text or a made-up language?
+(9) Using level design to create an ambiance for evoking unique emotions
+(15) How can we make a post-apocalyptic scenario seem peaceful, pleasant and hopeful?
+(12) A game that makes you feel OK to be a normal, non-creative person.
+(13) Can an existential game make the player feel relaxed or calm, rather than anxious and stressed?
+(12) What does radical softness mean mechanically</pre>
+
 # WEEK 1 TASKS
 
 ## do this ASAP
