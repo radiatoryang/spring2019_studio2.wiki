@@ -9,7 +9,9 @@ creative challenge results:
 (12) A game that makes you feel OK to be a normal, non-creative person.
 (13) Can an existential game make the player feel relaxed or calm, rather than anxious and stressed?
 (12) What does radical softness mean mechanically
-Physical meets tactile and digital</pre>
+Physical meets tactile and digital
+Controls of the game follows a rhythm
+</pre>
 
 # WEEK 1 TASKS
 
