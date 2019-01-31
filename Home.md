@@ -8,7 +8,8 @@ creative challenge results:
 (15) How can we make a post-apocalyptic scenario seem peaceful, pleasant and hopeful?
 (12) A game that makes you feel OK to be a normal, non-creative person.
 (13) Can an existential game make the player feel relaxed or calm, rather than anxious and stressed?
-(12) What does radical softness mean mechanically</pre>
+(12) What does radical softness mean mechanically
+Physical meets tactile and digital</pre>
 
 # WEEK 1 TASKS
 
