@@ -14,7 +14,7 @@ creative challenge results:
 
 ## do this ASAP
 for each group:
-- make a Slack channel and invite me to it too
+- make a Slack channel and invite me, Stephen, and Laurenz to it too
 
 each group needs a document (or write this in the Slack channel)
 - agree on **"ground rules" / "group values"**, 3-5 principles... (what you care about / how you agree to talk to each other)... some examples:
