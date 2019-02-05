@@ -1,4 +1,4 @@
-creative challenge results:
+<!--creative challenge results:
 <pre>(13) A competitive game from a genre that’s usually associated with complexity or high barrier-to-entry, but simplified as much as possible
 (9) A multiplayer game where players cheat
 (15) Can we incorporate strong cooperation elements into a stealth game?
@@ -11,9 +11,40 @@ creative challenge results:
 (12) What does radical softness mean mechanically
 Physical meets tactile and digital
 Controls of the game follows a rhythm
-</pre>
+</pre>-->
 
-# WEEK 1 TASKS
+# WEEK 2 AGENDA + TASKS (due Feb 12)
+
+## Tues, Feb 5: game seed presentations
+- take notes on feedback and reactions
+- it's ok to modify game seeds later, especially in response to feedback
+
+## Thurs, Feb 7: lab time
+- mini-lesson: Unity primer / basics / review (~45 minutes... bring your laptop, be ready to code)
+     - make some simple text games with keyboard input + UI Text
+     - make a simple 3D game with tank controls and trigger objects
+- work time, come up with an "exploratory prototyping plan" (see below)
+
+## due next Tuesday, Feb 12:
+- read ["What Do Prototypes Prototype"](https://pdfs.semanticscholar.org/30bc/6125fab9d9b2d5854223aeea7900a218f149.pdf), a _very influential_ design paper from Apple in 1997
+- decide which game seed you want to prototype, update the presentation to reflect any edits or changes
+- upload an "exploratory prototype plan" document to Slack:
+     - generate 5+ smaller exploring questions about that game seed _(examples: "How do we make jumping feel dangerous?" / "What is a good crafting system UI?" / "How do we make something feel like a romantic comedy?" / "How do we make NPC dialogue feel good to use?")_
+     - for each question, describe an exploratory prototype that will try to answer that question _(examples: "Our jumping prototype will prioritize game feel: with working player character, camera system, FX, and a test level"... "Our jumping prototype will prioritize procedural generation: with proc gen levels, spooky level tiles, basic player character"... etc.)_
+          - based on the reading ("What Do Prototypes Prototype"), what category of prototype is this?
+          - for each prototype, everyone should have a task OR pair-up on the task (experienced coder + less-experienced coder?) 
+          - scope for ~1 week per prototype
+     - rank the prototype ideas in terms of priority... discuss which questions are most important? what to tackle first?
+          - we will attempt 2-3 prototypes over the next 2-3 weeks
+          - each group must present their prototype in-class each week
+     - Robert and TAs will check-in with the group during Thursday lab
+     - upload prototype plan to your Slack before class on Tuesday, Feb 12
+     - next week: we will work in Unity + cover group management techniques + review Git practices
+
+***
+***
+
+# WEEK 1 TASKS, due Feb 5
 
 ## do this ASAP
 for each group:
