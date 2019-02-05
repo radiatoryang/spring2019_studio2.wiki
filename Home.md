@@ -41,7 +41,7 @@ Controls of the game follows a rhythm
           - you do not have to present these exploratory prototypes to class; just Robert and TAs
           - when you get to a prototype that has solid promise, your group should make a "proof of concept" plan (but don't worry about this right now) and pitch the class
      - Robert and TAs will check-in with the group during Thursday lab
-     - upload prototype plan to your Slack before class on Tuesday, Feb 12
+     - Producers: upload prototype plan to your Slack before class on Tuesday, Feb 12
      - next week: we will work in Unity + cover group management techniques + review Git practices
 
 ***
