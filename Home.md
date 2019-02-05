@@ -22,7 +22,7 @@ Controls of the game follows a rhythm
 ## Thurs, Feb 7: lab time
 - OPTIONAL mini-lesson: Unity primer / basics / review (~45 minutes... bring your laptop, be ready to code)
      - make some simple text games with keyboard input + UI Text
-     - make a simple 3D game with tank controls and trigger objects
+     - make a simple 3D game with collectibles
      - (again, this is an optional technical lesson)
 - work time, come up with an "exploratory prototyping plan" (see below)
 
