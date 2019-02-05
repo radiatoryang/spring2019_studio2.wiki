@@ -20,9 +20,10 @@ Controls of the game follows a rhythm
 - it's ok to modify game seeds later, especially in response to feedback
 
 ## Thurs, Feb 7: lab time
-- mini-lesson: Unity primer / basics / review (~45 minutes... bring your laptop, be ready to code)
+- OPTIONAL mini-lesson: Unity primer / basics / review (~45 minutes... bring your laptop, be ready to code)
      - make some simple text games with keyboard input + UI Text
      - make a simple 3D game with tank controls and trigger objects
+     - (again, this is an optional technical lesson)
 - work time, come up with an "exploratory prototyping plan" (see below)
 
 ## due next Tuesday, Feb 12:
@@ -31,12 +32,14 @@ Controls of the game follows a rhythm
 - upload an "exploratory prototype plan" document to Slack:
      - generate 5+ smaller exploring questions about that game seed _(examples: "How do we make jumping feel dangerous?" / "What is a good crafting system UI?" / "How do we make something feel like a romantic comedy?" / "How do we make NPC dialogue feel good to use?")_
      - for each question, describe an exploratory prototype that will try to answer that question _(examples: "Our jumping prototype will prioritize game feel: with working player character, camera system, FX, and a test level"... "Our jumping prototype will prioritize procedural generation: with proc gen levels, spooky level tiles, basic player character"... etc.)_
+          - "self-contained" mechanic or interactive idea
           - based on the reading ("What Do Prototypes Prototype"), what category of prototype is this?
           - for each prototype, everyone should have a task OR pair-up on the task (experienced coder + less-experienced coder?) 
           - scope for ~1 week per prototype
      - rank the prototype ideas in terms of priority... discuss which questions are most important? what to tackle first?
-          - we will attempt 2-3 prototypes over the next 2-3 weeks
-          - each group must present their prototype in-class each week
+          - each group should attempt 2-3 prototypes over the next 2-3 weeks
+          - you do not have to present these exploratory prototypes to class; just Robert and TAs
+          - when you get to a prototype that has solid promise, your group should make a "proof of concept" plan (but don't worry about this right now) and pitch the class
      - Robert and TAs will check-in with the group during Thursday lab
      - upload prototype plan to your Slack before class on Tuesday, Feb 12
      - next week: we will work in Unity + cover group management techniques + review Git practices
