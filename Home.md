@@ -24,7 +24,7 @@ Controls of the game follows a rhythm
      - make some simple text games with keyboard input + UI Text
      - make a simple 3D game with collectibles
      - (again, this is an optional technical lesson)
-- decide which game seed you want to prototype, update the presentation to reflect any edits or changes
+- decide which game seed you want to prototype, update the presentation to reflect edits (writing = helps coordinate the group)
 - work time, come up with an "exploratory prototyping plan" (see below)
 
 ## due next Tuesday, Feb 12:
