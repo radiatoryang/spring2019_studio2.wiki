@@ -39,11 +39,14 @@ Controls of the game follows a rhythm
           - scope for ~1 week per prototype
      - as a group, rank the prototype ideas in terms of priority... discuss which questions are most important? what to tackle first?
           - each group should attempt 2-3 prototypes over the next 2-3 weeks
-          - you do not have to present these exploratory prototypes to class; just Robert and TAs
-          - when you get to a prototype that has solid promise, your group should make a "proof of concept" plan (but don't worry about this right now) and pitch the class
-     - Robert and TAs will check-in with the group during Thursday lab
-     - Producers: upload prototype plan to your Slack before class on Tuesday, Feb 12
-     - next week: we will work in Unity + cover group management techniques + review Git practices
+          - for now, you do not have to present these exploratory prototypes to class... you just have to show it to your group + Robert and TAs
+     - Robert and TAs will check-in with each group during second half of Thursday lab
+     - Producers: **upload the prototype plan to your Slack channel before class on Tuesday, Feb 12**
+
+## next week:
+- we will work in Unity
+- group management techniques
+- review Git version control practices
 
 ***
 ***
