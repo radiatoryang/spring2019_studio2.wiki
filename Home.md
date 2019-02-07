@@ -37,7 +37,7 @@ Controls of the game follows a rhythm
           - for each prototype, everyone should have a task OR pair-up on the task (experienced coder + less-experienced coder?) 
           - define: how will you know if the prototype worked? what are the criteria for success?
           - scope for ~1 week per prototype
-     - rank the prototype ideas in terms of priority... discuss which questions are most important? what to tackle first?
+     - as a group, rank the prototype ideas in terms of priority... discuss which questions are most important? what to tackle first?
           - each group should attempt 2-3 prototypes over the next 2-3 weeks
           - you do not have to present these exploratory prototypes to class; just Robert and TAs
           - when you get to a prototype that has solid promise, your group should make a "proof of concept" plan (but don't worry about this right now) and pitch the class
