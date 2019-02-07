@@ -24,12 +24,13 @@ Controls of the game follows a rhythm
      - make some simple text games with keyboard input + UI Text
      - make a simple 3D game with collectibles
      - (again, this is an optional technical lesson)
-- decide which game seed you want to prototype, update the presentation to reflect edits (writing = helps coordinate the group)
+- decide which game seed you want to prototype... if there are any big changes, then WRITE IT DOWN and AGREE ON IT
 - work time, come up with an "exploratory prototyping plan" (see below)
 
 ## due next Tuesday, Feb 12:
 - read ["What Do Prototypes Prototype"](https://pdfs.semanticscholar.org/30bc/6125fab9d9b2d5854223aeea7900a218f149.pdf), a _very influential_ design paper from Apple in 1997
 - upload an "exploratory prototype plan" document to Slack:
+     - summarize your game seed in 1 sentence
      - generate 5+ smaller exploring questions about that game seed _(examples: "How do we make jumping feel dangerous?" / "What is a good crafting system UI?" / "How do we make something feel like a romantic comedy?" / "How do we make NPC dialogue feel good to use?")_
      - for each question, describe an exploratory prototype that will try to answer that question _(examples: "Our jumping prototype will prioritize game feel: with working player character, camera system, FX, and a test level"... "Our jumping prototype will prioritize procedural generation: with proc gen levels, spooky level tiles, basic player character"... etc.)_
           - "self-contained" mechanic or interactive idea
