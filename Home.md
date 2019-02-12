@@ -13,6 +13,18 @@ Physical meets tactile and digital
 Controls of the game follows a rhythm
 </pre>-->
 
+# WEEK 3 AGENDA + TASKS (due Feb 19)
+
+## Tues, Feb 12: setup your GitHub stuff and begin prototyping
+- check-in with prototype plans
+- everyone should read through / complete the SourceTree lab / tutorial
+- work on your prototypes
+- if you want / need help, come to the classroom at 4:30pm
+
+## Thurs, Feb 14:
+- group management stuff, how to run your meetings
+- work on your prototypes
+
 # WEEK 2 AGENDA + TASKS (due Feb 12)
 
 ## Tues, Feb 5: game seed presentations
