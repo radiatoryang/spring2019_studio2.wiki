@@ -25,6 +25,13 @@ Controls of the game follows a rhythm
 - group management stuff, how to run your meetings
 - work on your prototypes
 
+## next week: HAVE A PROTOTYPE READY!
+- Robert and TAs will check-in and look at your prototype
+- we will talk about more complicated GitHub stuff (e.g. pull requests)
+
+***
+***
+
 # WEEK 2 AGENDA + TASKS (due Feb 12)
 
 ## Tues, Feb 5: game seed presentations
