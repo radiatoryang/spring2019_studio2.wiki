@@ -22,7 +22,15 @@ Controls of the game follows a rhythm
 - if you want / need help, come to the classroom at 4:30pm
 
 ## Thurs, Feb 14:
-- group management stuff, how to run your meetings
+- start doing **"standups"**, every Tuesday and Thursday
+    1. everyone stand up in an open area (unless you are physically unable to stand up), DO NOT SIT DOWN UNTIL THE MEETING IS OVER
+    2. designate a "conch" object -- if you are holding the conch, you are the speaker, it is your turn to talk
+    3. go around and take turns to talk:
+        a) what were you supposed to work on? ("I was supposed to build level 2 and level 3")
+        b) what did you actually do? ("but I was very busy, I could only make level 2, sorry")
+        c) were you blocked by anything? ("for level 2, I needed tree sprites and bird NPCs")
+        d) what needs to happen next? ("but what if level 2 uses the castle graphics instead? should I do that?")
+
 - work on your prototypes
 
 ## next week: HAVE A PROTOTYPE READY!
