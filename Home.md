@@ -37,11 +37,11 @@ Controls of the game follows a rhythm
     - you can use [GitHub Projects](https://help.github.com/articles/about-project-boards/) or [Trello](https://trello.com/en-US/tour) for this
     - link to it in your studio2 Slack channel.
 
-## next week: HAVE A PROTOTYPE READY!
+## next week, due Feb 19: HAVE A PROTOTYPE READY!
 - Robert and TAs will check-in and look at your prototype
 - we will talk about more complicated GitHub stuff (e.g. pull requests, merging) next week
 
-## ASK US FOR HELP!
+## btw, ASK US FOR HELP!
 - Stephen: design and collaboration help
 - Laurenz: Unity / Maya / SourceTree help
 - Robert: any help
