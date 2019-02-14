@@ -26,12 +26,15 @@ Controls of the game follows a rhythm
     1. everyone stand up in an open area (unless you are physically unable to stand up), DO NOT SIT DOWN UNTIL THE MEETING IS OVER
     2. designate a "conch" object -- if you are holding the conch, you are the speaker, it is your turn to talk
     3. go around and take turns to talk:
-        a) what were you supposed to work on? ("I was supposed to build level 2 and level 3")
-        b) what did you actually do? ("but I was very busy, I could only make level 2, sorry")
-        c) were you blocked by anything? ("for level 2, I needed tree sprites and bird NPCs")
-        d) what needs to happen next? ("but what if level 2 uses the castle graphics instead? should I do that?")
-
-- work on your prototypes
+        1. what were you supposed to work on? _("I was supposed to build level 2 and level 3")_
+        2. what did you actually do? _("but I was very busy, I could only make level 2, sorry")_
+        3. were you blocked by anything? _("for level 2, I needed tree sprites and bird NPCs")_
+        4. what needs to happen next? _("but what if level 2 uses the castle graphics instead? should I do that?")_
+- maintain an online **taskboard / kanban board** with 3+ columns
+    - column 1: "to-do", these are all the tasks you have to do, eventually
+    - column 2: "in progress", when you're working on it then put your name on it
+    - column 3: "done", put your card in this column when you're done
+- work on your prototypes, be ready to test next week
 
 ## next week: HAVE A PROTOTYPE READY!
 - Robert and TAs will check-in and look at your prototype
