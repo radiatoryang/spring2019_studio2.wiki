@@ -34,7 +34,8 @@ Controls of the game follows a rhythm
     - column 1: "to-do", these are all the tasks you have to do, eventually
     - column 2: "in progress", when you're working on it then put your name on it
     - column 3: "done", put your card in this column when you're done
-    - you can use [GitHub Projects](https://help.github.com/articles/about-project-boards/) or [Trello](https://trello.com/en-US/tour) for this; link to it in your studio2 Slack channel.
+    - you can use [GitHub Projects](https://help.github.com/articles/about-project-boards/) or [Trello](https://trello.com/en-US/tour) for this
+    - link to it in your studio2 Slack channel.
 
 ## next week: HAVE A PROTOTYPE READY!
 - Robert and TAs will check-in and look at your prototype
