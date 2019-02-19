@@ -17,7 +17,7 @@ Controls of the game follows a rhythm
 
 ## Tues, Feb 19: prototype check-in
 - do a stand-up, focusing on what you need to do to get your prototype #1 build ready for today
-- check-in: how did prototype #1 go?
+- check-in: how did prototype #1 go? let's test
 - also, feel free to ask classmates for feedback on prototypes too (but it's so early that I won't force you to do presentations)
 
 ## Thurs, Feb 21: work time + group collab stuff
