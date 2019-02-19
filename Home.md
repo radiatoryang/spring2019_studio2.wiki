@@ -16,7 +16,7 @@ Controls of the game follows a rhythm
 # WEEK 4 AGENDA + TASKS (2/19, 2/21)
 
 ## Tues, Feb 19: prototype check-in
-- do a stand-up, focusing on what you need to do to get a build ready today
+- do a stand-up, focusing on what you need to do to get your prototype #1 build ready for today
 - check-in: how did prototype #1 go?
 - also, feel free to ask classmates for feedback on prototypes too (but it's so early that I won't force you to do presentations)
 
