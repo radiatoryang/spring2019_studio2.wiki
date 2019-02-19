@@ -13,6 +13,21 @@ Physical meets tactile and digital
 Controls of the game follows a rhythm
 </pre>-->
 
+# WEEK 4 AGENDA + TASKS (2/19, 2/21)
+
+## Tues, Feb 19: prototype check-in
+- do a stand-up, focusing on what you need to do to get a build ready today
+- check-in: how did prototype #1 go?
+- also, feel free to ask classmates for feedback on prototypes too (but it's so early that I won't force you to do presentations)
+
+## Thurs, Feb 21: work time + group collab stuff
+- we'll go over GitHub group collaboration stuff, specifically branching / pull requests / merging
+- check-in: how is prototype #2 going?
+- (narrative framework primer lesson will be pushed to next week? or replaced with raycasting primer? what do we want?)
+
+***
+***
+
 # WEEK 3 AGENDA + TASKS (due Feb 19)
 
 ## Tues, Feb 12: setup your GitHub stuff and begin prototyping
