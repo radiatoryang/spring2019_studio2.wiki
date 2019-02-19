@@ -1,3 +1,8 @@
+### new schedule:
+- Feb 26: show prototype 2, raycasting primer in Thurs lab
+- Mar 5: show prototype 3, narrative dialogue systems in Thurs lab
+- Mar 12: proof of concept presentations / greenlight
+
 <!--creative challenge results:
 <pre>(13) A competitive game from a genre that’s usually associated with complexity or high barrier-to-entry, but simplified as much as possible
 (9) A multiplayer game where players cheat
