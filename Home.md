@@ -25,6 +25,7 @@ Controls of the game follows a rhythm
 
 ## Thurs, Feb 28: work on prototype #3
 - optional 60 minute lesson: raycasting primer in Unity, three common use cases: grounded-check, LoS / AI steering, mouse-based raycasting via painting
+- next week, March 5: show prototype #3
 
 ***
 ***
