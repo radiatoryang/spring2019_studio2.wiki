@@ -18,6 +18,17 @@ Physical meets tactile and digital
 Controls of the game follows a rhythm
 </pre>-->
 
+# WEEK 5 AGENDA + TASKS (2/26)
+
+## Tues, Feb 26: prototype #2 check-in
+- do a stand-up; coordinate whatever you need to playtest your prototype build
+
+## Thurs, Feb 28: work on prototype #3
+- optional 60 minute lesson: raycasting primer in Unity, three common use cases: grounded-check, LoS / AI steering, mouse-based raycasting via painting
+
+***
+***
+
 # WEEK 4 AGENDA + TASKS (2/19, 2/21)
 
 ## Tues, Feb 19: prototype check-in
