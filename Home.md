@@ -23,8 +23,8 @@ Controls of the game follows a rhythm
 ## Tuesday, March 5th: prototype #3 check-in
 - do a stand-up; coordinate whatever you need to playtest your prototype build
 
-## Thursday, March 7th: start working on "proof of concept presentation" (due March 12 next Tuesday)
-~7 minutes / 10 slides maximum, upload PDF to your team's Slack channel, try to address:
+## Thursday, March 7th: start working on "proof of concept" greenlight presentation
+~7 minutes / 10 slides maximum, upload PDF to your team's Slack channel by March 12th, try to address:
 - remind us of your creative challenge
 - for each prototype: what did you make, what was the core question, and what was the result / feedback?
 - now that you have prototyped, pitch us your game concept again, and be more specific: what is the core game loop, show us a screenshot mockup
