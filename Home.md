@@ -18,6 +18,21 @@ Physical meets tactile and digital
 Controls of the game follows a rhythm
 </pre>-->
 
+# WEEK 6 AGENDA + TASKS (3/5, 3/7)
+
+## Tuesday, March 5th: prototype #3 check-in
+- do a stand-up; coordinate whatever you need to playtest your prototype build
+
+## Thursday, March 7th: start working on "proof of concept presentation" (due March 12 next Tuesday)
+~7 minutes / 10 slides maximum, upload PDF to your team's Slack channel, try to address:
+- remind us of your creative challenge
+- for each prototype: what did you make, what was the core question, and what was the result / feedback?
+- now that you have prototyped, pitch us your game concept again, and be more specific: what is the core game loop, show us a screenshot mockup
+- plan the rest of the semester: define at least 2 milestones, and what you will plan to show on which week
+
+***
+***
+
 # WEEK 5 AGENDA + TASKS (2/26)
 
 ## Tues, Feb 26: prototype #2 check-in
