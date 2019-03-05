@@ -28,7 +28,8 @@ Controls of the game follows a rhythm
 - remind us of your creative challenge
 - for each prototype: what did you make, what was the core question, and what was the result / feedback?
 - now that you have prototyped, pitch us your game concept again, and be more specific: what is the core game loop, show us a screenshot mockup
-- plan the rest of the semester: define at least 2 milestones, and what you will plan to show on which week
+- plan the rest of the semester: define at least 2 major milestones over the rest of the semester
+     - "milestone": which game systems will work, how finalized are the assets? what won't work / what won't be implemented yet? which parts are you prioritizing? what day or week will it be ready? (in the industry, you often get paid based on meeting milestones)
 
 ***
 ***
