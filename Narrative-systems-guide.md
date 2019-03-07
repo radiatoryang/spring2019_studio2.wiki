@@ -1,6 +1,6 @@
 If your game has a lot of story text or NPC dialogue, you should probably use a narrative system. The system should have basic "scripting" functions (to define a variable, to give branching choices) and let you write easily. I'm just going to talk about two general purpose narrative systems that have been used on real Unity games, and are flexible enough for a visual novel or RPG or whatever you want.
 
-For a more in-depth comparison, check out Katherine Neil's post: [Twine 2 vs Ink vs Yarn Unity integration](https://medium.com/@haikus_by_KN/twine-2-vs-ink-a-quick-and-dirty-unity-integration-comparison-99fe1e4549d)
+For a more in-depth comparison, check out both of Katherine Neil's posts: [Authoring interactive narrative in Twine 2 vs Ink vs Yarn](https://medium.com/@haikus_by_KN/authoring-interactive-narrative-in-twine-2-vs-ink-a-quick-and-dirty-comparison-using-examples-e695eb4dfc3e) and [Twine 2 vs Ink vs Yarn Unity integration](https://medium.com/@haikus_by_KN/twine-2-vs-ink-a-quick-and-dirty-unity-integration-comparison-99fe1e4549d)
 
 # YARN
 free open-source community-built system used for Night In The Woods
