@@ -2,28 +2,32 @@ If your game has a lot of story text or NPC dialogue, you should probably use a 
 
 For a more in-depth comparison, check out both of Katherine Neil's posts: [Authoring interactive narrative in Twine 2 vs Ink vs Yarn](https://medium.com/@haikus_by_KN/authoring-interactive-narrative-in-twine-2-vs-ink-a-quick-and-dirty-comparison-using-examples-e695eb4dfc3e) and [Twine 2 vs Ink vs Yarn Unity integration](https://medium.com/@haikus_by_KN/twine-2-vs-ink-a-quick-and-dirty-unity-integration-comparison-99fe1e4549d)
 
-# YARN
-free open-source community-built system used for Night In The Woods
+## Yarn Spinner
+free open-source community-built system used for Night In The Woods https://github.com/thesecretlab/YarnSpinner
 
-## Strengths of Yarn
-- simple, lightweight
-- good for RPGs
+### Strengths of Yarn Spinner
+- simple, lightweight, inspired by Twine
+- good for RPGs and dialogue
 - simple scripting file format, compile is all internal
 - Robert knows it pretty well and can help you do stuff with it
 - very extensible, you can declare your own custom functions or override whatever you want
 
-## Weaknesses of Yarn
-- no robust editor yet (but I'm working on it)
+### Weaknesses of Yarn Spinner
+- no robust editor yet (but I'm working on it!)
 - supports only simple variable types (int, float, string) and simple functions (if statements)
 - can't do any in-line text replacement yet
 - not the best for handling very text-heavy games (like interactive fiction)
 
-# INK
-free open-source system actively maintained by Inkle Studios
+## Ink
+free open-source system actively maintained by Inkle Studios, used in 80 Days https://github.com/inkle/ink-unity-integration
 
-## Strengths of Ink
-- more like a programming language, supports lists and can support in-line text modification
+### Strengths of Ink
+- more like a programming language, supports list types, easily supports in-line text modification
+- robust Unity Editor debugger and testing tool, with lots of features
+- very solid and stable, actively maintained by a game studio
 
-## Weaknesses of Ink
+### Weaknesses of Ink
 - script files must be compiled; so using the external editor is a must, editing in Rider or VS is impossible
+- maybe too much functionality, overkill, more complicated than what you need sometimes
+- syntax is more complicated than Yarn
 
