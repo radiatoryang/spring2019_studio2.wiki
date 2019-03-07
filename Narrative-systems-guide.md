@@ -9,14 +9,13 @@ For a more in-depth comparison, check out both of Katherine Neil's posts: [Autho
 ## Yarn Spinner
 free open-source community-built system used for Night In The Woods https://github.com/thesecretlab/YarnSpinner
 
-### Strengths of Yarn Spinner
-- simple, lightweight, inspired by Twine
+### Strengths of Yarn Spinner: it's simple
 - good for RPGs and dialogue
-- simple scripting file format, compile is all internal
+- simple scripting file format, inspired by Twine
 - Robert knows it pretty well and can help you do stuff with it
 - very extensible, you can declare your own custom functions or override whatever you want
 
-### Weaknesses of Yarn Spinner
+### Weaknesses of Yarn Spinner: it's too simple sometimes?
 - no robust editor yet (but I'm working on it!)
 - supports only simple variable types (int, float, string) and simple functions (if statements)
 - can't do any in-line text replacement yet
@@ -25,15 +24,14 @@ free open-source community-built system used for Night In The Woods https://gith
 ## Ink
 free open-source system actively maintained by Inkle Studios, used in 80 Days https://github.com/inkle/ink-unity-integration
 
-### Strengths of Ink
+### Strengths of Ink: it does a lot
 - more like a programming language, supports list types
 - easily supports in-line text modification
 - robust Unity Editor debugger and testing tool, with lots of features
 - very solid and stable, actively maintained by a game studio
 
-### Weaknesses of Ink
+### Weaknesses of Ink: it's too complicated sometimes?
 - it's more separated from Unity than Yarn, more like a black box / its own virtual machine
-- script files must be compiled; so using the external editor is a must, editing in Rider or VS is impossible
 - maybe too much functionality, overkill, more complicated than what you need sometimes
 - syntax is more complicated than Yarn
 
@@ -48,4 +46,11 @@ First, open a Unity project. For testing purposes, make a new project and DO NOT
 2. download a Yarn editor tool
     - original Yarn editor (standalone): https://github.com/InfiniteAmmoInc/Yarn
     - Merino (built into Unity editor): https://github.com/radiatoryang/merino
-3. open 
+3. in Unity, open and test ``Assets\YarnSpinner\Examples\YarnSpinnerBasicExample.unity`` demo scene
+4. in Yarn editor or text editor, edit ``Assets\YarnSpinner\Examples\DemoAssets\SimpleExampleScript.yarn.txt`` script file
+
+## Ink
+1. download and import the Ink-Unity integration unitypackage https://github.com/inkle/ink-unity-integration/releases
+2. download the "Inky" editor tool  https://github.com/inkle/inky/releases
+3. in Unity, open and test ``Assets\Plugins\Ink\Example\Example.unity`` demo scene
+4. in Inky or text editor, edit ``Assets\Plugins\Ink\Example\Ink\story.ink`` script file
