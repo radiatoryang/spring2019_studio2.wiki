@@ -24,6 +24,8 @@ Controls of the game follows a rhythm
 - do a stand-up; coordinate whatever you need to playtest your prototype build
 
 ## Thursday, March 7th: wrap-up prototyping, start working on "proof of concept" greenlight presentation
+did we still want a narrative systems / dialogue system primer or no?
+
 ~7 minutes / 10 slides maximum, **upload PDF to your team's Slack channel by March 12th**, try to address:
 - remind us of your creative challenge
 - for each prototype: what did you make, what was the core question, and what was the result / feedback?
