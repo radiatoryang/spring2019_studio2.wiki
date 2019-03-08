@@ -4,6 +4,8 @@ I'm just going to talk about two general purpose narrative systems that have bee
 
 For a more in-depth comparison, check out both of Katherine Neil's posts: [Authoring interactive narrative in Twine 2 vs Ink vs Yarn](https://medium.com/@haikus_by_KN/authoring-interactive-narrative-in-twine-2-vs-ink-a-quick-and-dirty-comparison-using-examples-e695eb4dfc3e) and [Twine 2 vs Ink vs Yarn Unity integration](https://medium.com/@haikus_by_KN/twine-2-vs-ink-a-quick-and-dirty-unity-integration-comparison-99fe1e4549d)
 
+For an in-depth example, see [Robert's "Ropework" project template](https://github.com/radiatoryang/ropework) that uses Yarn Spinner to make a simple visual novel framework and implements custom functionality.
+
 # COMPARISON
 
 ## Yarn Spinner
