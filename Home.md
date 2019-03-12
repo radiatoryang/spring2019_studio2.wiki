@@ -18,6 +18,19 @@ Physical meets tactile and digital
 Controls of the game follows a rhythm
 </pre>-->
 
+# WEEK 7 AGENDA
+
+## Tuesday, March 12: "proof of concept" greenlight presentations
+- show us your prototyping process and results
+- based on your prototypes, revise your game concept
+- for the rest of the semester, plan 2+ milestones to present
+    - for each milestone, your group will demo your build in front of the class
+
+## Thursday, March 14: last work day before GDC and Spring Break
+- do we want a mini-lecture this week
+
+***
+
 # WEEK 6 AGENDA + TASKS (3/5, 3/7)
 
 ## Tuesday, March 5th: prototype #3 check-in
