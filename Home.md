@@ -24,7 +24,7 @@ Controls of the game follows a rhythm
 - show us your prototyping process and results
 - based on your prototypes, revise your game concept
 - for the rest of the semester, plan 2+ milestones to present
-    - for each milestone, your group will demo your build in front of the class
+    - for each milestone, your group will demo your build in front of the class and talk about it
 
 ## Thursday, March 14: last work day before GDC and Spring Break
 - do we want a mini-lecture this week
