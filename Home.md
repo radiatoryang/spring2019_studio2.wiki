@@ -27,7 +27,10 @@ Controls of the game follows a rhythm
     - for each milestone, your group will demo your build in front of the class and talk about it
 
 ## Thursday, March 14: last work day before GDC and Spring Break
-- do we want a mini-lecture this week
+- do a standup, delegate tasks for the next two weeks, iterate toward your next milestone
+- mini-lecture, intro to mecanim / intro to humanoid 3D animation stuff... resources:
+    - free Maya for students with @nyu.edu email: https://www.autodesk.com/education/free-software/maya
+    - free mocap animations: (need Adobe account) https://www.mixamo.com
 
 ***
 
