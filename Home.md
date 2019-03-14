@@ -8,6 +8,7 @@
 
 ## Thursday, March 14: last work day before GDC and Spring Break
 - do a standup, delegate tasks for the next two weeks, iterate toward your next milestone
+- paste a link to your taskboard or planning document in your Studio2 slack channel so I can check your sprint plan
 - mini-lecture, intro to mecanim / intro to humanoid 3D animation stuff... resources:
     - free Maya for students with @nyu.edu email: https://www.autodesk.com/education/free-software/maya
     - free mocap animations: (need Adobe account) https://www.mixamo.com
