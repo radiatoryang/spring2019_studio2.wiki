@@ -1,3 +1,17 @@
+# WEEK 8 AGENDA
+## milestones this week?
+- we'll start setting up milestones, and make a calendar on the wiki
+- for each milestone, your group must do a short demo to show the class / get feedback
+## do your group standup + work on your projects!
+## what mini-lesson do you want on Thursday? 
+	- proc gen (instantiation, game manager, for() loops)
+	- game feel (lerps, animation curves, coroutines, screen shake)
+	- make an FPS from scratch (code our own mouse look, character controller, raycast shooting)
+	- intro to shaders (make a simple water effect)
+
+***
+***
+
 # WEEK 7 AGENDA
 
 ## Tuesday, March 12: "proof of concept" greenlight presentations
