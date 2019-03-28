@@ -1,3 +1,15 @@
+# CALENDAR
+| Week              | Groups presenting milestone demos                                                  | Optional lesson |
+|-------------------|------------------------------------------------------------------------------------|--------|
+| 9 (Apr 2/4)       | Laure, DialADemon, UndergroundAnimals                                              | GameFeel + Coroutines |
+| 10 (Apr 9/11)     | CoopStealth, DoubleRachel, CodeHousewife, RadicallySoft, SCFighting, ForestNight   | none   |
+| 11 (Apr 16/18)    | Underground Animals                                                                | ProcGenMazeWorld |
+| 12 (Apr 23/25)    | Laure, DoubleRachel, DialADemon, CodeHouseWife, SCFighting (April 26), ForestNight | none   |
+| 13 (Apr 30/May 2) | CoopStealth, RadicallySoft                                                         | IntroToShaders |
+| 14 (May 7/9)      | EVERYONE                                                                           | none   |
+
+***
+***
 # WEEK 8 AGENDA
 ## milestones this week?
 - we'll start setting up milestones, and make a calendar on the wiki
