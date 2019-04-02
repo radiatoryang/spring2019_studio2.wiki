@@ -2,7 +2,7 @@
 | Week              | Groups presenting milestone demos                                                  | Optional lesson |
 |-------------------|------------------------------------------------------------------------------------|--------|
 | 9 (Apr 2/4)       | DialADemon, UndergroundAnimals, CodeHousewife                            | GameFeel + Coroutines |
-| 10 (Apr 9/11)     | CoopStealth, DoubleRachel, RadicallySoft, SCFighting, ForestNight   | none   |
+| 10 (Apr 9) (No class on Apr 11) | CoopStealth, DoubleRachel, RadicallySoft, SCFighting, ForestNight   | none   |
 | 11 (Apr 16/18)    | Laure, UndergroundAnimals, CodeHousewife                                           | ProcGenMazeWorld |
 | 12 (Apr 23/25)    | DoubleRachel, DialADemon, SCFighting (April 26), ForestNight | none   |
 | 13 (Apr 30/May 2) | Laure, CoopStealth, RadicallySoft, CodeHouseWife                                | IntroToShaders |
