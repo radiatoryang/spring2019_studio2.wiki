@@ -1,10 +1,10 @@
 # CALENDAR
 | Week              | Groups presenting milestone demos                                                  | Optional lesson |
 |-------------------|------------------------------------------------------------------------------------|--------|
-| 9 (Apr 4 Thurs)       | DialADemon, UndergroundAnimals, CodeHousewife                            | GameFeel + Coroutines |
+| 9 (Apr 4 Thurs)       | DialADemon, UndergroundAnimals, CodeHousewife                            | (canceled) |
 | 10 (Apr 9) (No class on Apr 11) | CoopStealth, DoubleRachel, RadicallySoft, SCFighting, ForestNight   | none   |
-| 11 (Apr 16 Tues)    | Laure                                        | ProcGenMazeWorld |
-| 12 (Apr 23 Tues)    | DoubleRachel, DialADemon, SCFighting, ForestNight, CodeHousewife, UndergroundAnimals  | none   |
+| 11 (Apr 16 Tues)    | Laure                                        | GameFeel + Coroutines |
+| 12 (Apr 23 Tues)    | DoubleRachel, DialADemon, SCFighting, ForestNight, CodeHousewife, UndergroundAnimals  | ProcGenMazeWorld   |
 | 13 (Apr 30 Tues) | Laure, CoopStealth, RadicallySoft, CodeHouseWife                                | IntroToShaders |
 | 14 (May 9 Thurs)      | EVERYONE                                                                           | none   |
 
