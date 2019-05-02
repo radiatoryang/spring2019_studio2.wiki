@@ -9,7 +9,7 @@
 - either an online itch.io page / public webpage, or a PDF mockup from Google Docs, etc
 - must include the following:
 	- 2+ hi-resolution screenshots (1080p+) _(in Unity use [ScreenCapture.CaptureScreenshot](https://docs.unity3d.com/ScriptReference/ScreenCapture.CaptureScreenshot.html) or [Instant Screenshot](https://assetstore.unity.com/packages/tools/instant-screenshot-24122 ))_
-	- short video (2-5 minutes) embed or link (use OBS to record gameplay footage)
+	- short video (2-5 minutes) youtube embed or link (use OBS to record gameplay footage)
 	- text description (what is the game; what do we do in it; who made it)
 	- upload windows and OSX .zip builds
 - paste link (or upload PDF) to ```#finaldeliverable``` in the Studio 2 Slack
