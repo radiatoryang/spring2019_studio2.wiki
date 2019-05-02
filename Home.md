@@ -7,6 +7,7 @@
 ## final deliverable: game page or portfolio page, due May 16
 - one per group
 - either an online itch.io page / public webpage, or a PDF mockup from Google Docs, etc
+    - itch.io page can be password protected or unlisted, if you want
 - must include the following:
 	- 2+ hi-resolution screenshots (1080p+) _(in Unity use [ScreenCapture.CaptureScreenshot](https://docs.unity3d.com/ScriptReference/ScreenCapture.CaptureScreenshot.html) or [Instant Screenshot](https://assetstore.unity.com/packages/tools/instant-screenshot-24122 ))_
 	- short video (2-5 minutes) youtube embed or link (use OBS to record gameplay footage)
