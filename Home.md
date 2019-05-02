@@ -12,6 +12,7 @@
 	- short video (2-5 minutes) embed or link (use OBS to record gameplay footage)
 	- text description (what is the game; what do we do in it; who made it)
 	- upload windows and OSX .zip builds
+- paste link (or upload PDF) to ```#finaldeliverable``` in the Studio 2 Slack
 
 ***
 
