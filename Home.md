@@ -1,4 +1,21 @@
-# CALENDAR
+## last week of class
+
+- May 7: work day, check-in, panic time
+- May 9: last day of class... playtest, debrief, potluck
+    - (optional) bring some snacks, treats, or non-alcoholic beverages to share in class
+
+## final deliverable: game page or portfolio page, due May 16
+- one per group
+- either an online itch.io page / public webpage, or a PDF mockup from Google Docs, etc
+- must include the following:
+	- 2+ hi-resolution screenshots (1080p+) from inside the level _(in Unity use [ScreenCapture.CaptureScreenshot](https://docs.unity3d.com/ScriptReference/ScreenCapture.CaptureScreenshot.html) or [Instant Screenshot](https://assetstore.unity.com/packages/tools/instant-screenshot-24122 ))_
+	- short video (2-5 minutes) embed or link (use OBS to record gameplay footage)
+	- text description (what is the game; what do we do in it; who made it)
+	- upload windows and OSX .zip builds
+
+***
+
+## CALENDAR
 | Week              | Groups presenting milestone demos                                                  | Optional lesson |
 |-------------------|------------------------------------------------------------------------------------|--------|
 | 9 (Apr 4 Thurs)       | DialADemon, UndergroundAnimals, CodeHousewife                            | (canceled) |
@@ -10,6 +27,7 @@
 
 ***
 ***
+
 # WEEK 8 AGENDA
 ## milestones this week?
 - we'll start setting up milestones, and make a calendar on the wiki
