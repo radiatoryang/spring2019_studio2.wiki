@@ -1,5 +1,5 @@
-## last week of class
-
+## last days of class
+- May 2: work day, check-in, optional intro to shaders mini-lesson
 - May 7: work day, check-in, panic time
 - May 9: last day of class... playtest, debrief, potluck
     - (optional) bring some snacks, treats, or non-alcoholic beverages to share in class
