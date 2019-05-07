@@ -25,7 +25,7 @@
 | 11 (Apr 16 Tues)    | Laure                                        | GameFeel + Coroutines |
 | 12 (Apr 23 Tues)    | DoubleRachel, DialADemon, SCFighting, ForestNight, CodeHousewife, UndergroundAnimals  | (canceled)   |
 | 13 (Apr 30 Tues) | Laure, CoopStealth, RadicallySoft, CodeHouseWife                                | IntroToShaders |
-| 14 (May 9 Thurs)      | EVERYONE                                                                           | none   |
+| 14 (May 9 Thurs)      | NO ONE (playtest instead)                                                        | none   |
 
 ***
 ***
